@@ -1,0 +1,21 @@
+﻿experiment,split,source_fr,reference_en,normalized_reference,prediction,stopped_on_eos
+gelu,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the instructions,True
+gelu,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes you have no better not to think about it,True
+gelu,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,children are less than no years in this pool are not in this year,True
+gelu,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,the boy who has a paper number,True
+gelu,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+gelu,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+gelu,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+gelu,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+gelu,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is at the wedding,True
+gelu,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+gelu,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+gelu,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful guy,True
+gelu,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had for the church on sundays,True
+gelu,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why must sing with tom,True
+gelu,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot that,True
+gelu,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and strong,True
+gelu,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend she went home,True
+gelu,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we have ten minutes to be five minutes,True
+gelu,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when did your daughter,True
+gelu,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True

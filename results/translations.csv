@@ -1,0 +1,141 @@
+﻿experiment,split,source_fr,reference_en,normalized_reference,prediction,stopped_on_eos
+baseline,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the situation,True
+baseline,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes he doesnt do his best not just,True
+baseline,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,children are less than usual years to the pool,True
+baseline,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,the boy has a paper who crashed paper,True
+baseline,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think thats not forget you,True
+baseline,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+baseline,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+baseline,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+baseline,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is at the liter,True
+baseline,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+baseline,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+baseline,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful voice,True
+baseline,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to the church on sundays,True
+baseline,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why must sing with tom,True
+baseline,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot im conservative,True
+baseline,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and young,True
+baseline,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend she is home,True
+baseline,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we can wait for five minutes,True
+baseline,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when is your daughter,True
+baseline,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True
+gelu,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the instructions,True
+gelu,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes you have no better not to think about it,True
+gelu,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,children are less than no years in this pool are not in this year,True
+gelu,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,the boy who has a paper number,True
+gelu,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+gelu,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+gelu,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+gelu,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+gelu,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is at the wedding,True
+gelu,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+gelu,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+gelu,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful guy,True
+gelu,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had for the church on sundays,True
+gelu,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why must sing with tom,True
+gelu,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot that,True
+gelu,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and strong,True
+gelu,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend she went home,True
+gelu,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we have ten minutes to be five minutes,True
+gelu,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when did your daughter,True
+gelu,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True
+pre_ln,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the police,True
+pre_ln,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes it is better enough,True
+pre_ln,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,the children of these are getting getting getting getting healthy,True
+pre_ln,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,its the boy who caused,True
+pre_ln,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+pre_ln,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+pre_ln,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+pre_ln,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+pre_ln,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is at the liter,True
+pre_ln,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+pre_ln,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+pre_ln,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful person,True
+pre_ln,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to bed on sundays,True
+pre_ln,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why i must sing with tom,True
+pre_ln,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot for me,True
+pre_ln,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he young and young and unmarried,True
+pre_ln,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend,True
+pre_ln,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we have some dollars we dollars,True
+pre_ln,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when did you find her daughter,True
+pre_ln,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True
+ffn_1024,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the united states,True
+ffn_1024,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes as her best not just stand that,True
+ffn_1024,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,children are less of them in this pool,True
+ffn_1024,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,this is the boy who took a paper,True
+ffn_1024,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+ffn_1024,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+ffn_1024,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often people are people,True
+ffn_1024,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+ffn_1024,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is at the best,True
+ffn_1024,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+ffn_1024,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+ffn_1024,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful,True
+ffn_1024,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to bed,True
+ffn_1024,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why i have to sing with tom,True
+ffn_1024,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot that i,True
+ffn_1024,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and dangerous,True
+ffn_1024,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend in she is home,True
+ffn_1024,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we had ten five between us,True
+ffn_1024,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when is your daughter,True
+ffn_1024,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True
+ffn_512,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has stopped to brush,True
+ffn_512,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes what is better not much right,True
+ffn_512,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,the children are less years of years are not to the lights,True
+ffn_512,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,the boy who is a paper of paper,True
+ffn_512,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+ffn_512,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+ffn_512,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+ffn_512,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+ffn_512,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is in the liter,True
+ffn_512,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+ffn_512,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+ffn_512,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful guy,True
+ffn_512,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to the church,True
+ffn_512,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why i must sing with tom,True
+ffn_512,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot to write,True
+ffn_512,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and young,True
+ffn_512,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend is home,True
+ffn_512,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we have ten other between us,True
+ffn_512,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when did your daughter is the perfect,True
+ffn_512,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True
+heads_4,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the united states,True
+heads_4,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes is better not to be easy,True
+heads_4,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,the children are less than that big,True
+heads_4,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,the boy is a paper,True
+heads_4,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+heads_4,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+heads_4,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+heads_4,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+heads_4,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is similar to the liter,True
+heads_4,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+heads_4,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+heads_4,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful person,True
+heads_4,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to the sunday,True
+heads_4,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why must sing with tom,True
+heads_4,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot to forgot,True
+heads_4,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and young and young,True
+heads_4,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend she went home,True
+heads_4,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we have no insurance,True
+heads_4,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when is this your daughter has become has,True
+heads_4,test,Je vais bien.,I'm doing well.,im doing well,im going to go,True
+heads_16,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the united states,True
+heads_16,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes he doesnt better go out of being alone,True
+heads_16,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,children are less less than usual in this dress,True
+heads_16,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,this is the boy who took a paper,True
+heads_16,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think this is wrong you,True
+heads_16,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+heads_16,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+heads_16,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+heads_16,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is in the liter,True
+heads_16,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+heads_16,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+heads_16,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful guy,True
+heads_16,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to bed on sundays,True
+heads_16,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why i have to sing tom,True
+heads_16,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot,True
+heads_16,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and strong,True
+heads_16,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend will home,True
+heads_16,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we should have one before each other,True
+heads_16,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when did that girl has your mind,True
+heads_16,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True

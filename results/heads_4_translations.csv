@@ -1,0 +1,21 @@
+﻿experiment,split,source_fr,reference_en,normalized_reference,prediction,stopped_on_eos
+heads_4,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the united states,True
+heads_4,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes is better not to be easy,True
+heads_4,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,the children are less than that big,True
+heads_4,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,the boy is a paper,True
+heads_4,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+heads_4,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+heads_4,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often manipulates people,True
+heads_4,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+heads_4,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is similar to the liter,True
+heads_4,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+heads_4,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+heads_4,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful person,True
+heads_4,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to the sunday,True
+heads_4,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why must sing with tom,True
+heads_4,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot to forgot,True
+heads_4,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and young and young,True
+heads_4,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend she went home,True
+heads_4,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we have no insurance,True
+heads_4,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when is this your daughter has become has,True
+heads_4,test,Je vais bien.,I'm doing well.,im doing well,im going to go,True

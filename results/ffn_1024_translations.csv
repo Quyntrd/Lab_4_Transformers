@@ -1,0 +1,21 @@
+﻿experiment,split,source_fr,reference_en,normalized_reference,prediction,stopped_on_eos
+ffn_1024,train,Tom a des fourmis dans les jambes.,Tom has ants in his pants.,tom has ants in his pants,tom has ants in the united states,True
+ffn_1024,train,"Parfois, faire de son mieux ne suffit tout simplement pas.",Sometimes trying your best just isn't good enough.,sometimes trying your best just isnt good enough,sometimes as her best not just stand that,True
+ffn_1024,train,Les enfants de moins de treize ans ne sont pas admis dans cette piscine.,Children under thirteen years of age are not admitted to this swimming pool.,children under thirteen years of age are not admitted to this swimming pool,children are less of them in this pool,True
+ffn_1024,train,C'est le garçon qui a confectionné un avion de papier.,The boy made a paper plane.,the boy made a paper plane,this is the boy who took a paper,True
+ffn_1024,train,"Je pense que c'est évident, pas vous ?","I think it's obvious, don't you?",i think its obvious dont you,i think its obvious dont you,True
+ffn_1024,train,J'aimerais voyager seul.,I'd like to travel alone.,id like to travel alone,id like to travel alone,True
+ffn_1024,train,Tom manipule souvent les gens.,Tom often manipulates people.,tom often manipulates people,tom often people are people,True
+ffn_1024,train,Il est japonais.,He is Japanese.,he is japanese,he is japanese,True
+ffn_1024,train,L'essence est vendue au litre.,Gasoline is sold by the liter.,gasoline is sold by the liter,gasoline is at the best,True
+ffn_1024,train,Voici votre changement !,Here's your change.,heres your change,heres your change,True
+ffn_1024,test,J'aime votre chapeau.,I like your hat.,i like your hat,i like your hat,True
+ffn_1024,test,Tom est un beau mec.,Tom is a handsome guy.,tom is a handsome guy,tom is a beautiful,True
+ffn_1024,test,J'avais pour habitude d'aller à l'église le dimanche.,I used to go to church on Sunday.,i used to go to church on sunday,i had to go to bed,True
+ffn_1024,test,Pourquoi je dois chanter avec Tom ?,Why do I have to sing with Tom?,why do i have to sing with tom,why i have to sing with tom,True
+ffn_1024,test,"J'ai oublié, répondit-elle.","I forgot, she said.",i forgot she said,i forgot that i,True
+ffn_1024,test,Il est jeune et célibataire.,He's young and single.,hes young and single,he is young and dangerous,True
+ffn_1024,test,À quelle heure ton amie est-elle rentrée chez elle ?,What time did your friend go home?,what time did your friend go home,what time does your friend in she is home,True
+ffn_1024,test,Nous divisâmes dix dollars entre nous cinq.,We divided ten dollars among the five of us.,we divided ten dollars among the five of us,we had ten five between us,True
+ffn_1024,test,Quand est-ce que ta fille a atteint sa majorité ?,When did your daughter come of age?,when did your daughter come of age,when is your daughter,True
+ffn_1024,test,Je vais bien.,I'm doing well.,im doing well,im going to well,True
